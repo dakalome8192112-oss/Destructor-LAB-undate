@@ -1,6 +1,7 @@
 {
   "ultima_version": "1.1.0",
-  "bloquear_app": true,
+  "bloquear_app": false
+,
   "mensaje": "Hay una actualización lista en GitHub. Descárgala para continuar.",
   "link_github": "https://github.com/TU_USUARIO/destructor-lab-update/releases"
 }
